@@ -9,6 +9,10 @@
 
 The Worker is live. `tools/support_collector.py` is retained only for local/self-hosted development.
 
+## Safety
+
+Safety tip: Never run code or commands that someone posts in a comment, issue or chat, even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.
+
 This repository contains a dedicated Cloudflare Worker for tester diagnostics.
 
 The collector is isolated to this product. Do not point another application at this Worker or its storage bucket.

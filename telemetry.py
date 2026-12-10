@@ -227,7 +227,9 @@ def create_support_bundle(extra_status: dict[str, Any] | None = None) -> Path:
             "Universal AI Studio support bundle\n"
             "Generated locally. Known credentials/tokens are redacted where detectable.\n"
             "Review before sharing if filenames or paths are sensitive.\n"
-            f"Repository: {REPO_URL}\nIssues: {ISSUES_URL}\n")
+            f"Repository: {REPO_URL}\nIssues: {ISSUES_URL}\n\n"
+            "Safety tip: Never run code or commands that someone posts in a comment, issue or chat, "
+            "even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.\n")
         for path in sorted(log_dir.glob("*.jsonl*")):
             if path.is_file():
                 zf.write(path,arcname=f"logs/{path.name}")
